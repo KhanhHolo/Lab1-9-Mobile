@@ -9,18 +9,18 @@ export default function App() {
       <Image source={require("./assets/22IT224.jpg")} style={styles.avatar} />
 
       {/* Tên và nghề nghiệp */}
-      <Text style={styles.name}>Hoàng Lâm Phúc</Text>
+      <Text style={styles.name}>Hồ Phúc Khánh</Text>
       <Text style={styles.job}>Mobile Developer</Text>
 
       {/* Thông tin liên lạc */}
       <View style={styles.card}>
         <MaterialIcons name="email" size={24} color="#00bfff" />
-        <Text style={styles.cardText}>hoanglamphuc@gmail.com</Text>
+        <Text style={styles.cardText}>phuckhanhho@gmail.com</Text>
       </View>
 
       <View style={styles.card}>
         <Entypo name="phone" size={24} color="#00bfff" />
-        <Text style={styles.cardText}>+84 123 456 789</Text>
+        <Text style={styles.cardText}>+84 123 123 123</Text>
       </View>
     </View>
   );
@@ -29,7 +29,7 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: "#f25c02",
+    backgroundColor: "#f20202ff",
     alignItems: "center",
     justifyContent: "center",
     padding: 20,
